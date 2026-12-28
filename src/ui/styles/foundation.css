@@ -29,7 +29,7 @@
   --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.12);
   --glass-shadow: 0 10px 30px rgba(0, 0, 0, 0.42), 0 1px 3px rgba(0, 0, 0, 0.3);
   --glass-elevation: var(--glass-specular), var(--glass-shadow);
-  --accent: #00d4ff;
+  --accent: #f5b301;
   /* Every scrolling surface's scrollbar (the kit's .ui-scroll). */
   --scroll-thumb: rgba(0, 212, 255, 0.46);
   --scroll-track: rgba(255, 255, 255, 0.06);
