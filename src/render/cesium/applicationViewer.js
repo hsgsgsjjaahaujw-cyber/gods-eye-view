@@ -204,9 +204,9 @@ export function createApplicationViewer({
       viewer.scene.screenSpaceCameraController.zoomFactor *= 3;
       // Lite mode for phones: lower render resolution, coarser tiles and a
       // smaller tile cache so zooming does not exhaust mobile GPU memory.
-      viewer.resolutionScale = 0.65;
+      viewer.resolutionScale = 0.5;
       viewer.scene.msaaSamples = 1;
-      viewer.scene.globe.maximumScreenSpaceError = 4;
+      viewer.scene.globe.maximumScreenSpaceError = 6;
       viewer.scene.globe.tileCacheSize = 60;
     }
     limitZoomOut(viewer);
