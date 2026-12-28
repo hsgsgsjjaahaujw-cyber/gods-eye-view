@@ -45,7 +45,7 @@
     "changelog": "node scripts/assemble-changelog.mjs --write",
     "changelog:check": "node scripts/assemble-changelog.mjs --check",
     "dev": "vite",
-    "start": "node scripts/docker-start.mjs",
+    "start": "vite preview --host 127.0.0.1 --port 3000 --strictPort",
     "dev:secure": "./scripts/dev-secure.sh",
     "opensky:import": "./scripts/opensky-import-client.sh",
     "build": "vite build",
