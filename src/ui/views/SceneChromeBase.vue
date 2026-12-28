@@ -135,7 +135,7 @@ function onToastLeave(kind, event) {
         ><img src="/logo.svg" alt=""
       /></UiButton>
       <span id="title-wordmark" translate="no"
-        >GOD'S EYE <span class="title-accent">VIEW</span></span
+        >عين <span class="title-accent">الصقر</span></span
       ></h1
     >
     <p class="subtitle scene-text-holdout">{{
