@@ -138,9 +138,7 @@ function onToastLeave(kind, event) {
         >عين <span class="title-accent">الصقر</span></span
       ></h1
     >
-    <p class="subtitle scene-text-holdout">{{
-      t('YOUR WINDOW TO THE WORLD')
-    }}</p>
+    <p class="subtitle scene-text-holdout">MX1 • MOHSEN • <a href="https://t.me/v_9_k_e" target="_blank" rel="noopener">@v_9_k_e</a></p>
     <div
       v-if="fps"
       class="frame-rate-readout scene-text-holdout"
