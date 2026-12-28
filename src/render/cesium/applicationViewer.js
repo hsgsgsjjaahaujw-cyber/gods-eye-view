@@ -200,8 +200,15 @@ export function createApplicationViewer({
     // A phone pinch spans fewer screen pixels than desktop zoom gestures.
     // Keep Cesium's distance-aware zoom and collision limits, with less travel
     // required on touch-first screens. Mouse/trackpad sensitivity stays native.
-    if (globalThis.matchMedia?.('(pointer: coarse)').matches)
+    if (globalThis.matchMedia?.('(pointer: coarse)').matches) {
       viewer.scene.screenSpaceCameraController.zoomFactor *= 3;
+      // Lite mode for phones: lower render resolution, coarser tiles and a
+      // smaller tile cache so zooming does not exhaust mobile GPU memory.
+      viewer.resolutionScale = 0.65;
+      viewer.scene.msaaSamples = 1;
+      viewer.scene.globe.maximumScreenSpaceError = 4;
+      viewer.scene.globe.tileCacheSize = 60;
+    }
     limitZoomOut(viewer);
     // Cesium's wheel zoom can ask for a turn about a zero axis.
     guardDegenerateRotation(viewer.camera);
